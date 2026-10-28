@@ -1,5 +1,5 @@
 ### A Pluto.jl notebook ###
-# v0.20.21
+# v1.0.3
 
 using Markdown
 using InteractiveUtils
@@ -261,7 +261,7 @@ PlutoUI = "~0.7.71"
 PLUTO_MANIFEST_TOML_CONTENTS = """
 # This file is machine-generated - editing it directly is not advised
 
-julia_version = "1.12.1"
+julia_version = "1.12.7"
 manifest_format = "2.0"
 project_hash = "4fe5cd5f5eb747cbfc9371873629578b2170de90"
 
@@ -296,7 +296,7 @@ weakdeps = ["StyledStrings"]
 [[deps.CompilerSupportLibraries_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "e66e0078-7015-5450-92f7-15fbd957f2ae"
-version = "1.3.0+1"
+version = "1.3.1+2"
 
 [[deps.Dates]]
 deps = ["Printf"]
@@ -306,7 +306,7 @@ version = "1.11.0"
 [[deps.Downloads]]
 deps = ["ArgTools", "FileWatching", "LibCURL", "NetworkOptions"]
 uuid = "f43a241f-c20a-4ad4-852c-f6b1247861c6"
-version = "1.6.0"
+version = "1.7.0"
 
 [[deps.FileWatching]]
 uuid = "7b1f6079-737a-58dc-b8bc-7a2ca5c1b5ee"
@@ -360,7 +360,7 @@ version = "0.6.4"
 [[deps.LibCURL_jll]]
 deps = ["Artifacts", "LibSSH2_jll", "Libdl", "OpenSSL_jll", "Zlib_jll", "nghttp2_jll"]
 uuid = "deac9b47-8bc7-5906-a0fe-35ac56dc84c0"
-version = "8.11.1+1"
+version = "8.15.0+0"
 
 [[deps.LibGit2]]
 deps = ["LibGit2_jll", "NetworkOptions", "Printf", "SHA"]
@@ -406,7 +406,7 @@ version = "1.11.0"
 
 [[deps.MozillaCACerts_jll]]
 uuid = "14a3606d-f60d-562e-9121-12d972cd8159"
-version = "2025.5.20"
+version = "2025.11.4"
 
 [[deps.NetworkOptions]]
 uuid = "ca575930-c2e3-43a9-ace4-1e988b2c1908"
@@ -420,7 +420,7 @@ version = "0.3.29+0"
 [[deps.OpenSSL_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "458c3c95-2e84-50aa-8efc-19380b2a3a95"
-version = "3.5.1+0"
+version = "3.5.6+0"
 
 [[deps.Parsers]]
 deps = ["Dates", "PrecompileTools", "UUIDs"]
@@ -431,7 +431,7 @@ version = "2.8.3"
 [[deps.Pkg]]
 deps = ["Artifacts", "Dates", "Downloads", "FileWatching", "LibGit2", "Libdl", "Logging", "Markdown", "Printf", "Random", "SHA", "TOML", "Tar", "UUIDs", "p7zip_jll"]
 uuid = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
-version = "1.12.0"
+version = "1.12.1"
 
     [deps.Pkg.extensions]
     REPLExt = "REPL"
@@ -546,30 +546,30 @@ uuid = "8e850ede-7688-5339-a07c-302acd2aaf8d"
 version = "1.64.0+1"
 
 [[deps.p7zip_jll]]
-deps = ["Artifacts", "Libdl"]
+deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
 uuid = "3f19e933-33d8-53b3-aaab-bd5110c3b7a0"
-version = "17.5.0+2"
+version = "17.7.0+0"
 """
 
 # ╔═╡ Cell order:
-# ╟─924604ca-b892-11f0-27de-9dac36120a13
-# ╟─b41c3d0a-4afb-4c1a-8cf2-a49026d4fe03
-# ╟─7a6003d0-5f9a-4f6f-b7b9-ef7dbb6fc50a
-# ╟─a67e7786-ab9b-468f-88eb-3214fb0716cb
-# ╟─050732a5-4fcc-4b19-bb7a-c9a283ab247b
-# ╟─80aa6cad-5f03-43f1-9675-ed011cdba495
-# ╟─73c1101c-513d-4e76-af58-18ddf5646e2c
-# ╟─fdf5fe1a-552c-4c67-a275-14e0cb52fdc7
-# ╟─4e831c3d-59d3-4dfd-beb9-2aace5b8e95d
-# ╟─cb85ee6c-789c-4d5a-90e3-25b1f240e376
-# ╟─eeb7b986-f1d4-40f2-b72b-dec522133c37
-# ╟─cb51ae51-4144-4894-b41a-d72d87911384
-# ╟─a13cd61b-0dc5-4c98-ab56-0118a6a3bcb4
-# ╟─71f8bec7-66aa-495a-9e78-c66e94b37573
-# ╟─76ce7bf5-595d-4bc2-9afa-06f3468f9a12
-# ╟─2441ad82-6e4b-4753-b8c0-067f781ac16f
-# ╟─287150a6-d363-42fc-80d5-7acf7a952bbc
-# ╟─c25b0b57-8792-42fa-8c7d-0f6e86c05336
-# ╟─2fdd4b04-f3cc-4d62-b97c-050c0ef89b69
+# ╠═924604ca-b892-11f0-27de-9dac36120a13
+# ╠═b41c3d0a-4afb-4c1a-8cf2-a49026d4fe03
+# ╠═7a6003d0-5f9a-4f6f-b7b9-ef7dbb6fc50a
+# ╠═a67e7786-ab9b-468f-88eb-3214fb0716cb
+# ╠═050732a5-4fcc-4b19-bb7a-c9a283ab247b
+# ╠═80aa6cad-5f03-43f1-9675-ed011cdba495
+# ╠═73c1101c-513d-4e76-af58-18ddf5646e2c
+# ╠═fdf5fe1a-552c-4c67-a275-14e0cb52fdc7
+# ╠═4e831c3d-59d3-4dfd-beb9-2aace5b8e95d
+# ╠═cb85ee6c-789c-4d5a-90e3-25b1f240e376
+# ╠═eeb7b986-f1d4-40f2-b72b-dec522133c37
+# ╠═cb51ae51-4144-4894-b41a-d72d87911384
+# ╠═a13cd61b-0dc5-4c98-ab56-0118a6a3bcb4
+# ╠═71f8bec7-66aa-495a-9e78-c66e94b37573
+# ╠═76ce7bf5-595d-4bc2-9afa-06f3468f9a12
+# ╠═2441ad82-6e4b-4753-b8c0-067f781ac16f
+# ╠═287150a6-d363-42fc-80d5-7acf7a952bbc
+# ╠═c25b0b57-8792-42fa-8c7d-0f6e86c05336
+# ╠═2fdd4b04-f3cc-4d62-b97c-050c0ef89b69
 # ╟─00000000-0000-0000-0000-000000000001
 # ╟─00000000-0000-0000-0000-000000000002
