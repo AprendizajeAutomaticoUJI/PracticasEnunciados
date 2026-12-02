@@ -42,6 +42,19 @@ Vas a pobar varias arquitecturas de red, funciones de activación y optimizadore
 Vas a crear un libro de notas de Pluto para desarrollar la práctica. Este libro lo debes subir a aulavirtual para su evaluación.
 """
 
+# ╔═╡ 3bf46c7d-b1b5-4455-a704-c88253a4eb07
+md"""
+!!! important "Recordatorio"
+
+	Recordad escribir al principio de libro vuestros nombres.
+"""
+
+# ╔═╡ 9ba7a057-03ac-499a-8567-b0226f0c9875
+md"""
+!!! danger "Declaración de uso de la IA"
+	Si haces uso de la IA, debes indicar claramente qué fragmentos de código has creado con su ayuda, y también debe incorparar los prompts que has utilizado. Si no incluyes decaración de uso de la IA y se detecta su uso, la prácticas será calificada como **No Apta**.
+"""
+
 # ╔═╡ 80aa6cad-5f03-43f1-9675-ed011cdba495
 md"""
 # Duración de la práctica
@@ -118,16 +131,6 @@ describe(df) # df es el nombre del conjunto de datos
 ```
 
 Comprobarás que este conjunto de datos ya está *limpio*, no hay datos faltantes, afortunadamente no tenemos que preparar los datos.
-
-En este caso cada una de las muestras tiene más de dos características, por lo que no puedes representar todos los datos en un único gráfico. Sin embargo, sí que puede representar gráficas con pares de características para tener una  primera idea de sus dependencias, para ello es muy útil el método **pairplot** del paquete **PairPlots**:
-
-```julia
-using PairPlots
-
-pairplot(df) # df es un DataFrame
-```
-
-¿Cuál es la correlación del resto de variables con el número de anillos?
 """
 
 # ╔═╡ 71f8bec7-66aa-495a-9e78-c66e94b37573
@@ -171,7 +174,7 @@ Crea una red neuronal sencilla para comprobar que la puedes entrenar sin problem
 
 Recuerda que en Flux una red se define con:
 
-```julia
+```.julia
 modelo = Chain(
 	# Aquí cada una de las capas
 )
@@ -179,10 +182,10 @@ modelo = Chain(
 
 Para entrenar el modelo, el bucle básico es:
 
-```julia
+```.julia
 using Logging
 
-with_logger(NullLogger()) do
+with_logger(NullLogger()) do # No muestra información durante el entrenamiento.
 	for _ in 1:1000
 		Flux.train!(perdidas, modelo, [(X, y)], optimizador)
 	end
@@ -191,7 +194,7 @@ end
 
 La función de pérdidas, en este caso, puede ser la siguiente:
 
-```julia
+```.julia
 perdidas(modelo, X, y) = Flux.Losses.mse(modelo(X), y)
 ```
 
@@ -206,8 +209,8 @@ md"""
 
 Una vez que hayas comprobado que puedes entrenar el modelo y evaluar su rendimiento con *mse*, intenta mejorarla; para ello:
 
-1. Añade más capas a la red.
 1. Varía el número de neuronas en las capas.
+1. Añade más capas a la red.
 1. Varía la función de activación.
 1. Varía el optimizador.
 1. Cualquier otro detalle que se te ocurra.
@@ -220,6 +223,8 @@ md"""
 ## Presentar la solución
 
 Haz un pequeño estudio comentando las conclusiones a las que has llegado con todos los experimentos que has hecho.
+
+Compara los resultados que has obtenidos con los que obtuviste en la práctica de regresión lineal multiariada.
 """
 
 # ╔═╡ c25b0b57-8792-42fa-8c7d-0f6e86c05336
@@ -552,24 +557,26 @@ version = "17.7.0+0"
 """
 
 # ╔═╡ Cell order:
-# ╠═924604ca-b892-11f0-27de-9dac36120a13
-# ╠═b41c3d0a-4afb-4c1a-8cf2-a49026d4fe03
-# ╠═7a6003d0-5f9a-4f6f-b7b9-ef7dbb6fc50a
-# ╠═a67e7786-ab9b-468f-88eb-3214fb0716cb
-# ╠═050732a5-4fcc-4b19-bb7a-c9a283ab247b
-# ╠═80aa6cad-5f03-43f1-9675-ed011cdba495
-# ╠═73c1101c-513d-4e76-af58-18ddf5646e2c
-# ╠═fdf5fe1a-552c-4c67-a275-14e0cb52fdc7
-# ╠═4e831c3d-59d3-4dfd-beb9-2aace5b8e95d
-# ╠═cb85ee6c-789c-4d5a-90e3-25b1f240e376
-# ╠═eeb7b986-f1d4-40f2-b72b-dec522133c37
-# ╠═cb51ae51-4144-4894-b41a-d72d87911384
-# ╠═a13cd61b-0dc5-4c98-ab56-0118a6a3bcb4
-# ╠═71f8bec7-66aa-495a-9e78-c66e94b37573
-# ╠═76ce7bf5-595d-4bc2-9afa-06f3468f9a12
-# ╠═2441ad82-6e4b-4753-b8c0-067f781ac16f
-# ╠═287150a6-d363-42fc-80d5-7acf7a952bbc
-# ╠═c25b0b57-8792-42fa-8c7d-0f6e86c05336
-# ╠═2fdd4b04-f3cc-4d62-b97c-050c0ef89b69
+# ╟─924604ca-b892-11f0-27de-9dac36120a13
+# ╟─b41c3d0a-4afb-4c1a-8cf2-a49026d4fe03
+# ╟─7a6003d0-5f9a-4f6f-b7b9-ef7dbb6fc50a
+# ╟─a67e7786-ab9b-468f-88eb-3214fb0716cb
+# ╟─050732a5-4fcc-4b19-bb7a-c9a283ab247b
+# ╟─3bf46c7d-b1b5-4455-a704-c88253a4eb07
+# ╟─9ba7a057-03ac-499a-8567-b0226f0c9875
+# ╟─80aa6cad-5f03-43f1-9675-ed011cdba495
+# ╟─73c1101c-513d-4e76-af58-18ddf5646e2c
+# ╟─fdf5fe1a-552c-4c67-a275-14e0cb52fdc7
+# ╟─4e831c3d-59d3-4dfd-beb9-2aace5b8e95d
+# ╟─cb85ee6c-789c-4d5a-90e3-25b1f240e376
+# ╟─eeb7b986-f1d4-40f2-b72b-dec522133c37
+# ╟─cb51ae51-4144-4894-b41a-d72d87911384
+# ╟─a13cd61b-0dc5-4c98-ab56-0118a6a3bcb4
+# ╟─71f8bec7-66aa-495a-9e78-c66e94b37573
+# ╟─76ce7bf5-595d-4bc2-9afa-06f3468f9a12
+# ╟─2441ad82-6e4b-4753-b8c0-067f781ac16f
+# ╟─287150a6-d363-42fc-80d5-7acf7a952bbc
+# ╟─c25b0b57-8792-42fa-8c7d-0f6e86c05336
+# ╟─2fdd4b04-f3cc-4d62-b97c-050c0ef89b69
 # ╟─00000000-0000-0000-0000-000000000001
 # ╟─00000000-0000-0000-0000-000000000002
